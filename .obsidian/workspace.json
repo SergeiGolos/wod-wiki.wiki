@@ -1,0 +1,233 @@
+{
+  "main": {
+    "id": "3a10e9b4accede5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "d16f878008f1a2ca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0022b94830c9ae14",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "plans/2026-05-13-preview-palette-dogfood-plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-05-13-preview-palette-dogfood-plan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ae42d1bd34deb84b",
+    "type": "split",
+    "children": [
+      {
+        "id": "4baddf92755a92b0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0aa2799732490642",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "33eef8c20cf38a65",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0b15c8fe3fc48745",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 369.5
+  },
+  "right": {
+    "id": "edf5d816016d707a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b072f6121ee0839e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c78a34481780963",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "design-system/00.layout-template/app-template.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for app-template"
+            }
+          },
+          {
+            "id": "f7e97bd803d66328",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "design-system/00.layout-template/app-template.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from app-template"
+            }
+          },
+          {
+            "id": "311b991f077390da",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a02b12a88d595209",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d4f872da551a9f80",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "design-system/00.layout-template/app-template.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of app-template"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0022b94830c9ae14",
+  "lastOpenFiles": [
+    "adr/github-actions-delivery-flow.md",
+    "reports/audits/wod-328-preview-palette-implementation.md",
+    "plans/2026-05-13-preview-palette-implementation-sequence.md",
+    "reports/audits/preview-palette-token-map.md",
+    "reports/audits/preview-vs-production-color-diff.md",
+    "reports/audits/assets/preview-vs-production",
+    "reports/audits/assets",
+    "product/feeds/crossfit-programming/2025-12-08/friday-benchmark.md",
+    "plans/2026-05-13-preview-palette-dogfood-plan.md",
+    "reports/wod-327-missing-next-step-recovery-2026-05-13.md",
+    "reports/wod-324-preview-pages-basepath-fix-2026-05-13.md",
+    "reports/wod-325-preview-base-path-validation-2026-05-13.md",
+    "reports/wod-322-preview-pages-verification-2026-05-13.md",
+    "reports/wod-320-preview-workflow-log-inspection-2026-05-13.md",
+    "reports/wod-318-recovery-execution-2026-05-13.md",
+    "reports/wod-316-board-decision-2026-05-13.md",
+    "reports/wod-315-board-decision-2026-05-13.md",
+    "reports/wod-308-stall-and-recovery-diagnosis-2026-05-13.md",
+    "domain-model/repositories.md",
+    "domain-model/README.md",
+    "domain-model/overview.md",
+    "domain-model/entities.md",
+    "domain-model/analytics-data-contract.md",
+    "design-system/guides/how-to-build-dialects.md",
+    "adr/command-palette-architecture.md",
+    "agents/cto/TOOLS.md",
+    "reports/wod-308-productivity-audit-2026-05-13.md",
+    "product/feeds/dan-john-40-day/2025-12-10/day-05-easy-strength.md",
+    "product/feeds/dan-john-40-day/2025-12-10",
+    "product/feeds/dan-john-40-day/2025-12-08",
+    "product/feeds/dan-john-40-day/2025-12-05",
+    "product/feeds/dan-john-40-day/2025-12-03",
+    "product/feeds/dan-john-40-day/2025-12-01",
+    "product/feeds/dan-john-40-day",
+    "product/feeds/crossfit-programming/2026-01-12",
+    "product/feeds/crossfit-programming/2026-01-05",
+    "archive/diagrams/wod.wiki.canvas",
+    "archive/diagrams/view-panel-architecture.canvas",
+    "archive/diagrams/syntax-feedback.canvas",
+    "archive/diagrams/reporting-targets.canvas",
+    "archive/diagrams/planner.wod.wiki.canvas",
+    "archive/diagrams/metric-container-alignment.canvas",
+    "archive/diagrams/dialect-architecture.canvas",
+    "archive/diagrams/consistent-parallax.canvas"
+  ]
+}
