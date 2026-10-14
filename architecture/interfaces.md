@@ -162,17 +162,32 @@ Packs override; they never replace the base grammar and default analytics.
 
 ## `wod` CLI
 
-The engine CLI exposes the pipeline for scripts and tests:
+The engine CLI exposes the pipeline for scripts, tests, and self-hosting. Install globally with `bun add --global @bitcobblers/wod-wiki-engine`, or run `bun install && bun run build:cli` in a checkout. The distribution includes the shared API handler and both prebuilt hosting apps; global use needs no checkout or build tools.
 
 ```bash
-# Parse a file
-wod parse workout.txt
+# Prepare the configured database (idempotent; preserves notes/metrics)
+bun run wod init --db ./wodwiki.db
 
-# Run a file (headless)
-wod run workout.txt
+# Parse a file — saves the authored note
+bun run wod parse workout.txt
 
-# Query saved facts (stdin or file)
-wod query "sum:reps{} by effort"
+# Run a file (headless) — saves session metrics
+bun run wod run workout.txt
+
+# Query saved facts: the database by default, or a corpus/stdin dataset
+bun run wod query "sum:rep{} by {effort}"
+bun run wod query "sum:rep{} by {effort}" --corpus dataset.json
+
+# Serve the app + API over the configured database (Bun; requires init)
+bun run wod server --db ./wodwiki.db
+
+# Serve the browser-local (IndexedDB) static app — no backend, no database
+bun run wod playground
+
+# Delete the local SQLite file only; remote backends are never touched
+bun run wod reset --db ./wodwiki.db
 ```
 
-See [`05-architecture.md`](./05-architecture.md) and the engine package READMEs for more.
+Every database-backed subcommand uses `packages/engine/src/cli/config.ts`: flags beat the process environment, which beats `.env`. `--db` selects local SQLite even when the environment names a remote backend. `--db-driver`, `--database-url`, `--postgres-*`, and `--turso-*` select remote backends. `wod server` (also `wod serve`) and `wod playground` require Bun and load their packaged frontend relative to the installed module. They never build at startup. `--host`, `--port`, and `--dist` override hosting defaults; custom frontend paths, database paths, and environment files are working-directory relative. `server` requires an initialized database; `playground` never opens one. The shared handler lives at `packages/engine/src/server/app.ts` and is exported as `@bitcobblers/wod-wiki-engine/server` for `apps/api`.
+
+See [`overview.md`](./overview.md) and the engine package READMEs for more.
